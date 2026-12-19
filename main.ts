@@ -1,4 +1,9 @@
 // A one-line excuse for being late to work.
+// The joke stacks three small workplace betrayals in one breath:
+// a resigned alarm, a bus on leave, and an employee who still
+// somehow clocked in to a morning nobody else attended.
+// Keeping it under the 160-character cap is checked below,
+// and the validated text is written for the judge to read.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
